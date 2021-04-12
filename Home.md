@@ -14,17 +14,6 @@ The goal was to create an easy to integrate, non expensive, scalable and flexibl
 
 
 
-## 2. Requirements
-
-### Hardware for one Roc-MQTT-Display controller
--	1x   Lolin Wemos D1 mini, Lolin Wemos D1 mini pro or a clone of them. It should be an ESP8266 with min. 4MB memory
--	1x   I2C Multiplexer TCA9548A
--	1-8x   OLED Displays 0.91“ 128x32 I2C
-
-### Software
--	https://github.com/chrisweather/RocMQTTdisplay
--	MQTT broker in your network segment (on Raspberry Pi, Windows, Linux, …) 
--	Rocrail or another source that can generate the required MQTT messages
 
 ## 3. Wiring
 
