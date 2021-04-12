@@ -12,9 +12,6 @@ A Lolin/Wemos D1 mini ESP8266 and a TCA9548A I2C Multiplexer can drive up to eig
 Several D1 mini controllers can run together so the total number of displays is not limited.
 The goal was to create an easy to integrate, non expensive, scalable and flexible system of displays for railroad systems.
 
-## 1. Architecture
- ![Roc-MQTT-Display Architecture](https://github.com/chrisweather/RocMQTTdisplay/blob/main/doc/RocMQTTDisplay_Architecture.jpg)
-
 
 
 ## 2. Requirements
