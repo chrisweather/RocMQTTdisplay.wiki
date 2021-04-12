@@ -13,9 +13,6 @@ Several D1 mini controllers can run together so the total number of displays is 
 The goal was to create an easy to integrate, non expensive, scalable and flexible system of displays for railroad systems.
 
 
-
-
-
 ## 5. Installation
 * Serial Monitor if needed: 38400 Baud
 * Firewall ports for OTA must be allowed
@@ -24,10 +21,5 @@ The goal was to create an easy to integrate, non expensive, scalable and flexibl
 * **Important:** Upload the files from the data folder via ‘Tools/ESP8266 LittleFS Data Upload’ !!!
   If this option is not available install the plugin from here: [ESP8266 LittleFS Data Upload Tool](https://github.com/earlephilhower/arduino-esp8266littlefs-plugin)
   Do **NOT** use ‘Tools/ESP8266 Sketch Data Upload’, it will not work. It was for the on ESP8266 deprecated SPIFFS file system.
-
-## 6. Configuration
-* Preconfigure 'rmdsec.txt' from the data folder with your WIFI SSID and WIFI Password
-* Launch web based configuration via ‘http://your controller IP address’
-
 
 
