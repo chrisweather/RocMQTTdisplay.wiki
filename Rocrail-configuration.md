@@ -1,4 +1,4 @@
-## 4. Rocrail configuration settings to work with Roc-MQTT-Display
+## Rocrail configuration settings to work with Roc-MQTT-Display
  
 File / Rocview Properties...  
 Enable 'UTF-8'  
