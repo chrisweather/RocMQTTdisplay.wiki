@@ -35,30 +35,32 @@ The goal was to create an easy to integrate, non expensive, scalable and flexibl
 
 ![Breadboard Setup](https://github.com/chrisweather/RocMQTTdisplay/blob/main/doc/RMD001.jpg)
 
+
 ## 4. Rocrail configuration settings to work with Roc-MQTT-Display
 
-File / Rocview Properties…
+File / Rocview Properties...
 Enable „UTF-8“
+![Rocrail Enable UTF-8](https://github.com/chrisweather/RocMQTTdisplay/blob/main/doc/rr1UTF8.png)
 
-
-File / Rocrail Properties…
+File / Rocrail Properties...
 Hostname: Enter here the IP address of your MQTT Broker
+![Rocrail MQTT IP](https://github.com/chrisweather/RocMQTTdisplay/blob/main/doc/rr2MQTT1.png)
 
-
-File / Rocrail Properties…
+File / Rocrail Properties...
 Define an MQTT Controller
-
+![Rocrail MQTT Controller](https://github.com/chrisweather/RocMQTTdisplay/blob/main/doc/rr3MQTT2.png)
 
 MQTT Controller Properties
+![Rocrail MQTT Props](https://github.com/chrisweather/RocMQTTdisplay/blob/main/doc/rr4MQTT3.png)
 
-
+Tables / Text...
 Create a new text field
 
-
+Tables / Actions...
 Create an Action
 
 
-### Message Format sent from Rocrail text fields via MQTT
+### Message Format sent from Rocrail text fields or other sources via MQTT
 
 Format: ZZAMSG#Targets#Template#Station#Track#Destination#Departure#Train#TrainType#Message#Spare1#Spare2#
 
