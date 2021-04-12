@@ -31,3 +31,35 @@ Several D1 mini can run together so the total number of displays is not limited.
 ![Roc-MQTT-Display Wiring](https://github.com/chrisweather/RocMQTTdisplay/blob/main/doc/RocMQTTdisplay_Wiring.jpg)
 
 
+## 4. Rocrail configuration settings to work with Roc-MQTT-Display
+
+File / Rocview Properties…
+Enable „UTF-8“
+
+
+File / Rocrail Properties…
+Hostname: Enter here the IP address of your MQTT Broker
+
+
+File / Rocrail Properties…
+Define an MQTT Controller
+
+
+MQTT Controller Properties
+
+
+## 5. Installation
+* Serial Monitor if needed: 38400 Baud
+* Firewall ports for OTA must be allowed
+* Install required libraries in your Arduino IDE or the IDE of your choise
+* Compile and Upload the RocMQTTdisplay.ino sketch 
+* **Important: **Upload the files from the data folder via ‘Tools/ESP8266 LittleFS Data Upload’ !!!
+  If this option is not abvalable install the plugin from here: https://github.com/earlephilhower/arduino-esp8266littlefs-plugin
+  Do NOT use ‘Tools/ESP8266 Sketch Data Upload’, it will not work.
+
+## 6. Configuration
+* Preconfigure 'rmdsec.txt' from the data folder with your WIFI SSID and WIFI Password
+* Launch web based configuration via ‘http://your controller IP address’
+
+
+
