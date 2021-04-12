@@ -31,7 +31,7 @@ The goal was to create an easy to integrate, non expensive, scalable and flexibl
 
 ## 3. Wiring
 
-![](doc/RMD001.jpg)
+![Breadboard Setup](doc/RMD001.jpg)
 
 <img src="doc/RocMQTTdisplay_Wiring.jpg" width="50%" alt="Roc-MQTT-Display Wiring"/>
 
