@@ -61,43 +61,44 @@ Create an Action
 
 Format: ZZAMSG#Targets#Template#Station#Track#Destination#Departure#Train#TrainType#Message#Spare1#Spare2#
 
-ZZAMSG:          Identifier for relevant MQTT messages
-Targets:         Identifier for displays, D01 = Display01, D02=Display02, ..., can include more than one Display e.g.: D01D02
-Template:        Identifier for Template, T0 = Template 0, T1 = Template 1, ..., can include only one Template e.g.: T0
+* ZZAMSG:   Identifier for relevant MQTT messages
+* Targets:  Identifier for displays, D01 = Display01, D02=Display02, ..., can include more than one Display e.g.: D01D02
+* Template: Identifier for Template, T0 = Template 0, T1 = Template 1, ..., can include only one Template e.g.: T0
 
-0 - Station:     Name of the station
-1 - Track:       Track number
-2 - Destination: Destination city
-3 - Departure:   Departure time
-4 - Train:       Train number
-5 - TrainType:   Train Type for Logo selection
-6 - Message:     Flexible messages to display either static in the middle of the display or as a ticker at the top.
-                 A message in the middle: TPL_xscroll must be 0
-                 Example 1: ZZAMSG#D01#T0#Bhf01#1#####Zugdurchfahrt###
-                 A message ticker at the top: TPL_xscroll must be 1
-7 - Spare1:      For future features
-8 - Spare2:      For future features
+* 0 - Station:     Name of the station
+* 1 - Track:       Track number
+* 2 - Destination: Destination city
+* 3 - Departure:   Departure time
+* 4 - Train:       Train number
+* 5 - TrainType:   Train Type for Logo selection
+* 6 - Message:     * Flexible messages to display either static in the middle of the display or as a ticker at the top.
+                   * A message in the middle: TPL_xscroll must be 0
+                   * **Example 1:** ZZAMSG#D01#T0#Bhf01#1#####Zugdurchfahrt###
+                   * A message ticker at the top: TPL_xscroll must be 1
+* 7 - Spare1:      For future features
+* 8 - Spare2:      For future features
 
-                 [Rocrail Dynamic Text Variables](https://wiki.rocrail.net/doku.php?id=text-gen-de#dynamischer_text) can be used.
-                 Some of them have been tested but by far not all.
-                 Roc-MQTT-Display specific Command Variables:
-                 - NTP Time	{ntptime}
-                 - Rocrail Time	{rrtime}
+[Rocrail Dynamic Text Variables](https://wiki.rocrail.net/doku.php?id=text-gen-de#dynamischer_text) can be used.
+Some of them have been tested but by far not all.
+
+Roc-MQTT-Display specific Command Variables:
+* NTP Time	{ntptime}
+* Rocrail Time	{rrtime}
                     
-                 Example 2: ZZAMSG#D01#T0#Bhf01#1#####%lcid%###
+**Example 2:** ZZAMSG#D01#T0#Bhf01#1#####%lcid%###
 
-                 For dynamic time use:
-                 NTP time:     ZZAMSG#D01#T0#Bhf01#1#####{ntptime}###
-                 Rocrail time: ZZAMSG#D01#T0#Bhf01#1#####{rrtime}###
+For dynamic time use:
+ NTP time:     ZZAMSG#D01#T0#Bhf01#1#####{ntptime}###
+ Rocrail time: ZZAMSG#D01#T0#Bhf01#1#####{rrtime}###
 
-                 Clear Display D01 and D02
-                 Example 3: ZZAMSG#D01D02###########
+Clear Display D01 and D02
+**Example 3:** ZZAMSG#D01D02###########
 
-Example 4: ZZAMSG#D01#T0#Hamburg-Hbf#1#Bonn#10:22#ICE 597#ICE####
-Example 5: ZZAMSG#D01#T1#Bhf01#1#Köln-Bonn#10:22#ICE 597#ICE#5min Verspätung###
-Example 6: ZZAMSG#D01D02#T0#Station01#1#Bonn#10:22#IC 56#IC#5min delayed###
+**Example 4:** ZZAMSG#D01#T0#Hamburg-Hbf#1#Bonn#10:22#ICE 597#ICE####
+**Example 5:** ZZAMSG#D01#T1#Bhf01#1#Köln-Bonn#10:22#ICE 597#ICE#5min Verspätung###
+**Example 6:** ZZAMSG#D01D02#T0#Station01#1#Bonn#10:22#IC 56#IC#5min delayed###
 
-Example 7: Stationname: ZZAMSG#D01#T6#Bogenhausen#########
+**Example 7:** Stationname: ZZAMSG#D01#T6#Bogenhausen#########
 
 These are examples how to integrate Roc-MQTT-Display with Rocrail.
 All other sources that can generate the required MQTT messages will work as well.
