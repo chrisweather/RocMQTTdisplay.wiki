@@ -94,11 +94,13 @@ For dynamic time use:
  NTP time:     ZZAMSG#D01#T0#Bhf01#1#####{ntptime}###
  Rocrail time: ZZAMSG#D01#T0#Bhf01#1#####{rrtime}###
 
-Clear Display D01 and D02
+Clear Display D01 and D02  
 **Example 3:** ZZAMSG#D01D02###########
 
 **Example 4:** ZZAMSG#D01#T0#Hamburg-Hbf#1#Bonn#10:22#ICE 597#ICE####
+
 **Example 5:** ZZAMSG#D01#T1#Bhf01#1#Köln-Bonn#10:22#ICE 597#ICE#5min Verspätung###
+
 **Example 6:** ZZAMSG#D01D02#T0#Station01#1#Bonn#10:22#IC 56#IC#5min delayed###
 
 **Example 7:** Stationname: ZZAMSG#D01#T6#Bogenhausen#########
