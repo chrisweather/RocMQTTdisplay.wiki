@@ -31,8 +31,9 @@ The goal was to create an easy to integrate, non expensive, scalable and flexibl
 
 ## 3. Wiring
 
-![Roc-MQTT-Display Wiring](https://github.com/chrisweather/RocMQTTdisplay/blob/main/doc/RocMQTTdisplay_Wiring.jpg)
+<img src="doc/RocMQTTdisplay_Wiring.jpg" width="50%" alt="Roc-MQTT-Display Wiring"/>
 
+<img src="doc/RMD001.jpg" width="40%" alt="Breadboard Setup"/>
 
 ## 4. Rocrail configuration settings to work with Roc-MQTT-Display
 
