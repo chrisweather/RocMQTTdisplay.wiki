@@ -85,9 +85,9 @@ Format: ZZAMSG#Targets#Template#Station#Track#Destination#Departure#Train#TrainT
 Some of them have been tested but by far not all.
 
 Roc-MQTT-Display specific Command Variables:
-* NTP Time	{ntptime}
-* Rocrail Time	{rrtime}
-                    
+* NTP Time      {ntptime}  
+* Rocrail Time  {rrtime}  
+
 **Example 2:** ZZAMSG#D01#T0#Bhf01#1#####%lcid%###
 
 For dynamic time use:
@@ -103,7 +103,8 @@ Clear Display D01 and D02
 
 **Example 6:** ZZAMSG#D01D02#T0#Station01#1#Bonn#10:22#IC 56#IC#5min delayed###
 
-**Example 7:** Stationname: ZZAMSG#D01#T6#Bogenhausen#########
+Stationname  
+**Example 7:** ZZAMSG#D01#T6#Bogenhausen#########
 
 These are examples how to integrate Roc-MQTT-Display with Rocrail.
 All other sources that can generate the required MQTT messages will work as well.
