@@ -74,10 +74,9 @@ Format: ZZAMSG#Targets#Template#Station#Track#Destination#Departure#Train#TrainT
 * 3 - Departure:   Departure time
 * 4 - Train:       Train number
 * 5 - TrainType:   Train Type for Logo selection
-* 6 - Message:     * Flexible messages to display either static in the middle of the display or as a ticker at the top.
-                   * A message in the middle: TPL_xscroll must be 0
-                   * **Example 1:** ZZAMSG#D01#T0#Bhf01#1#####Zugdurchfahrt###
-                   * A message ticker at the top: TPL_xscroll must be 1
+* 6 - Message:     ** Flexible messages to display either static in the middle of the display or as a ticker at the top.
+                   ** A message in the middle: **Example 1:** ZZAMSG#D01#T0#Bhf01#1#####Zugdurchfahrt### 
+                   ** A message ticker at the top
 * 7 - Spare1:      For future features
 * 8 - Spare2:      For future features
 
