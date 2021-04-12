@@ -15,14 +15,6 @@ The goal was to create an easy to integrate, non expensive, scalable and flexibl
 
 
 
-## 3. Wiring
-
-![Roc-MQTT-Display Wiring](https://github.com/chrisweather/RocMQTTdisplay/blob/main/doc/RocMQTTdisplay_Wiring.jpg)
-
-![Breadboard Setup](https://github.com/chrisweather/RocMQTTdisplay/blob/main/doc/RMD001.jpg)
-
-
-
 ### Message Format sent from Rocrail text fields or other sources via MQTT
 
 Format: ZZAMSG#Targets#Template#Station#Track#Destination#Departure#Train#TrainType#Message#Spare1#Spare2#
