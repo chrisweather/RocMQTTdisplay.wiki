@@ -4,7 +4,7 @@
 **Welcome to the Roc-MQTT-display Wiki!**
 **The content will be updated and completed soon, stay tuned!**
 
-### What is Roc-MQTT-Display for?
+### What is Roc-MQTT-Display?
 It's a dynamic Passenger Information system for Model Railroad Stations controlled by Rocrail.
 Communicates with Rocrail via MQTT messages.
 A Lolin/Wemos D1 mini ESP8266 and a TCA9548A I2C Multiplexer can drive up to eight 0.91" 128x32 I2C OLED displays. 
