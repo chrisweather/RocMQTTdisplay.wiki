@@ -1,8 +1,9 @@
 
 # Roc-MQTT-Display
 
-**Welcome to the Roc-MQTT-display Wiki!**  
-**The content will be updated and completed step by step, stay tuned!**
+**Welcome to the Roc-MQTT-Display Wiki!**  
+**The content will be updated and completed step by step**
+Please use the GitHub Issues function to let me know what's mising in the documentation or code.  
 
 ### What is Roc-MQTT-Display?
 It's a dynamic Passenger Information system for Model Railroad Stations controlled by Rocrail.
