@@ -7,6 +7,6 @@ Please use the GitHub Issues function to share feature requests, bugs, docu gaps
 ### What is Roc-MQTT-Display?
 It's a dynamic Passenger Information system for Model Railroad Stations controlled by Rocrail, Node-RED or other programs that can send MQTT messages.
 Communicates with Rocrail, Node-RED or other sources via MQTT messages.
-A Lolin/Wemos D1 mini ESP8266 controller and a TCA9548A I2C Multiplexer can drive up to eight 0.91" 128x32 I2C OLED displays. 
+A Lolin/Wemos D1 mini ESP8266 controller and a TCA9548A I2C Multiplexer can drive up to eight I2C OLED displays. 
 Several D1 mini controllers can run together so the total number of displays is not limited.
 The goal was to create an easy to integrate, non expensive, scalable and flexible system of displays for model railroad systems.
