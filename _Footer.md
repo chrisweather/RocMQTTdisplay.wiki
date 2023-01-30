@@ -1,3 +1,3 @@
 
-| Copyright (c) 2020-2022 Christian Heinrichs.  All rights reserved.   |
+| Copyright (c) 2020-2023 Christian Heinrichs.  All rights reserved.   |
 | -------------------------------------------------------------------- | 
