@@ -16,4 +16,6 @@ This project is currently based on Rocrail but other solutions could provide the
 Based on train movement information in the train controller software, e.g. reservation of a block, the display messages get triggered.
 The data is send via MQTT protocol via WLAN to the display controller.
 With this architecture the display controllers can leverage the existing information.  
-![howitworks](https://github.com/chrisweather/RocMQTTdisplay/assets/23246503/2d1abb50-b4b5-4c03-b777-fe8243a6036c)
+
+![howitworks](https://github.com/chrisweather/RocMQTTdisplay/assets/23246503/2d1abb50-b4b5-4c03-b777-fe8243a6036c)  
+
